@@ -1,0 +1,8 @@
+*
+
+!*.c
+!*.md
+!.gitignore
+!Makefile
+!screenshots/
+!screenshots/*.png
