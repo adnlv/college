@@ -1,0 +1,17 @@
+*
+
+!ЗІКС.*
+!report.md
+!run_lab.sh
+!.gitignore
+!.markdownlint.json
+!tls-lab-06/
+tls-lab-06/*
+!tls-lab-06/leaf.pem
+!tls-lab-06/intermediates.pem
+!tls-lab-06/08-handshake.pcapng
+!tls-lab-06/09-tls12.pcapng
+!tls-lab-06/09-tls13.pcapng
+!screenshots/
+screenshots/*
+!screenshots/*.png
